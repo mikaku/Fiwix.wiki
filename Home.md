@@ -27,7 +27,7 @@ make floppy_update
 ```
 
 If you don't have a floppy drive but a bootable CDROM IDE/ATA drive, you can create your own Fiwix Installation CDROM by using your current operating system (i.e. Linux). To do this, you might want to download the Fiwix Test Suite
-archive. It comes with an old version of Busybox (1.01) which includes a lot of command line programs (including the '/sbin/init'), that forms a basic system environment. It also comes with a set of scripts to help you to create the
+archive. It comes with an old version of Busybox (1.01) which includes a lot of command line programs (including the `/sbin/init`), that forms a basic system environment. It also comes with a set of scripts to help you to create the
 bootable media.
 
 The scripts to create such bootable images cannot be executed under Fiwix because they need support for the loop device and the ISO9660 creation tools.
@@ -35,15 +35,15 @@ The scripts to create such bootable images cannot be executed under Fiwix becaus
 To create your own bootable CDROM ISO image you must do the following steps:
 
 1. Download the Fiwix Installation CDROM ISO image.
-1. Download the Fiwix floppy image or create a new one with 'make_image'.
-2. Edit the 'make_cdrom' script and adjust the values of the $INSTALLCD and
+2. Download the Fiwix floppy image or create a new one with `make_image`.
+3. Edit the `make_cdrom` script and adjust the values of the $INSTALLCD and
    $FIWIX_VERSION variables.
-3. Execute './make_cdrom'.
+4. Execute `./make_cdrom`.
 
 ## Installing
 Please keep in mind that this is a kernel in its very early stages and may well have serious bugs and broken features which have not yet been identified or resolved.
 
-Let me repeat that.
+*Let me repeat that*
 
 Please keep in mind that this is a kernel in its very early stages and may well have serious bugs and broken features which have not yet been identified or resolved.
 
