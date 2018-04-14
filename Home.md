@@ -1,7 +1,7 @@
 # Welcome to the Fiwix wiki!
 
 ## Compiling
-Before compiling you might want to tweak the kernel configuration, by changing the values in the `include/fiwix/config.h` file.
+Before compiling you might want to tweak the kernel configuration by changing the values in the `include/fiwix/config.h` file.
 
 The command needed to make a full compilation of the Fiwix kernel is:
 
