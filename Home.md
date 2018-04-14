@@ -40,8 +40,8 @@ To create your own bootable CDROM ISO image you must do the following steps:
 
 1. Download the Fiwix Installation CDROM ISO image.
 2. Download the Fiwix floppy image or create a new one with `make_image`.
-3. Edit the `make_cdrom` script and adjust the values of the $INSTALLCD and
-   $FIWIX_VERSION variables.
+3. Edit the `make_cdrom` script and adjust the values of the `$INSTALLCD` and
+   `$FIWIX_VERSION` variables.
 4. Execute `./make_cdrom`.
 
 ## Installing
@@ -75,7 +75,7 @@ The minimal requirements to use GNU/Fiwix are as follows:
 - 500MB IDE Hard disk (1GB recommended).
 
 
-Happy hacking.
+Happy hacking!
 
 ## License
 Fiwix is free software licensed under the terms of the ``, see the [LICENSE](LICENSE) file for more details.
