@@ -1,4 +1,8 @@
 # Welcome to the Fiwix wiki!
+Fiwix is an operating system kernel, written by Jordi Sanfeliu from scratch, based on the UNIX architecture and fully focused on being POSIX compatible. It is designed and developed mainly as a hobby OS but also for educational
+purposes, therefore the kernel code is kept as simple as possible.
+
+It runs on the i386 (x86 32bit) hardware architecture and is compatible with a good base of existing GNU applications.
 
 ## Compiling
 Before compiling you might want to tweak the kernel configuration by changing the values in the `include/fiwix/config.h` file.
@@ -55,6 +59,13 @@ You can proceed to install the GNU/Fiwix on a hard disk either once booted from 
 
 I recommend using Qemu or VMware Player, but if you want to use it on a real hardware you will need a PC with either a bootable floppy 1.44MB drive or an IDE/ATAPI CDROM drive.
 
+Let the system boot either from a floppy or a CDROM, and when you are ready just type:
+
+```
+install.sh
+```
+
+## Requirements
 The minimal requirements to use GNU/Fiwix are as follows:
 
 - Standard IBM PC-AT architecture.
@@ -63,11 +74,6 @@ The minimal requirements to use GNU/Fiwix are as follows:
 - Floppy disk (3.5", 1.44MB) or IDE/ATAPI CDROM.
 - 500MB IDE Hard disk (1GB recommended).
 
-Let the system boot either from a floppy or a CDROM, and when you are ready just type:
-
-```
-install.sh
-```
 
 Happy hacking.
 
