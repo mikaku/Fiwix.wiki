@@ -4,6 +4,8 @@ purposes, therefore the kernel code is kept as simple as possible.
 
 It runs on the i386 (x86 32bit) hardware architecture and is compatible with a good base of existing GNU applications.
 
+![Login](http://www.fiwix.org/imgs/shot3.png)
+
 ## Compiling
 Before compiling you might want to tweak the kernel configuration by changing the values in the `include/fiwix/config.h` file.
 
