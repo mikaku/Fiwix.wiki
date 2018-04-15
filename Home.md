@@ -78,4 +78,4 @@ The minimal requirements to use GNU/Fiwix are as follows:
 Happy hacking!
 
 ## License
-Fiwix is free software licensed under the terms of the MIT License, see the [LICENSE](LICENSE) file for more details.
+Fiwix is free software licensed under the terms of the MIT License, see the [License](LICENSE) file for more details.
