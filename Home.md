@@ -57,11 +57,11 @@ Please keep in mind that this is a kernel in its very early stages and may well 
 			*** USE AT YOUR OWN RISK! ***
 			*****************************
 
-You can proceed to install the GNU/Fiwix on a hard disk either once booted from the floppy or from the Live CDROM. If you chosen the former, you will also need the Live CDROM inserted in order to install all the packages that form all the system environment.
+You can proceed to install the GNU/Fiwix on a hard disk either once booted from the Live CDROM or from the floppy disk. In any case, you will always need the Live CDROM inserted in order to install all the packages that form all the system environment.
 
-I recommend using Qemu or VMware Player, but if you want to use it on a real hardware you will need a PC with either a bootable floppy 1.44MB drive or an IDE/ATAPI CDROM drive.
+I recommend using Qemu or VMware Player, but if you want to use it on a real hardware you will need a PC with either a bootable IDE/ATAPI CDROM drive or a floppy 1.44MB drive.
 
-Let the system boot either from a floppy or a CDROM, and when you are ready just type:
+Let the system boot and when you are ready just type:
 
 ```
 install.sh
@@ -73,8 +73,8 @@ The minimal requirements to use GNU/Fiwix are as follows:
 - Standard IBM PC-AT architecture.
 - i386 processor or higher.
 - 2MB of RAM memory (64MB recommended).
-- Floppy disk (3.5", 1.44MB) or IDE/ATAPI CDROM.
-- 500MB IDE Hard disk (1GB recommended).
+- IDE/ATAPI CDROM or Floppy disk (3.5", 1.44MB).
+- 500MB IDE/ATA Hard disk (1GB recommended).
 
 
 Happy hacking!
